@@ -19,4 +19,3 @@
 - [行李知識庫](references/packing-reference.md)
 - [旅遊資訊知識庫](references/travel-reference.md)
 - [完成前檢查](CHECKLIST.md)
-- [展示案例](docs/demo.md)
