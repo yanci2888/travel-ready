@@ -29,4 +29,3 @@ Travel-Ready 是一個智慧旅遊行前準備助手，透過網路搜尋、知�
 - `references/packing-reference.md`：行李與穿搭判斷標準。
 - `references/travel-reference.md`：旅遊資訊分析標準。
 - `CHECKLIST.md`：完成前檢查清單。
-- `docs/demo.md`：展示及測試案例。
